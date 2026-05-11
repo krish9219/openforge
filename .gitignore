@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+workspace/
+!workspace/.gitkeep
+*.log
+.DS_Store
+.idea/
+.vscode/
